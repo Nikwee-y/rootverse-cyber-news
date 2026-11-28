@@ -673,7 +673,9 @@
     "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
     "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-    "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
+    "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1349,6 +1351,8 @@
     "malwarebytes antivirus get 50 off during black friday 2026",
     "microsoft pushes emergency hotpatch to fix windows server crashes",
     "microsoft removes wsus server role in windows server 2028",
-    "sap confirms security incident after suspicious github activity"
+    "sap confirms security incident after suspicious github activity",
+    "college board confirms data breach after unauthorized password changes",
+    "qdir and desktopok windows utilities compromised to push python rat"
   ]
 }
