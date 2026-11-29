@@ -675,7 +675,9 @@
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
     "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
     "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-    "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+    "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1353,6 +1355,8 @@
     "microsoft removes wsus server role in windows server 2028",
     "sap confirms security incident after suspicious github activity",
     "college board confirms data breach after unauthorized password changes",
-    "qdir and desktopok windows utilities compromised to push python rat"
+    "qdir and desktopok windows utilities compromised to push python rat",
+    "new balance japan suffers breach exposing 37 million customer records",
+    "webzio launches selfservice dark web apis with free monthly credits"
   ]
 }
