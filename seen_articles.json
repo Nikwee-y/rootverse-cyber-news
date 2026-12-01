@@ -687,7 +687,14 @@
     "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
     "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
     "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-    "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
+    "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+    "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+    "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+    "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+    "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+    "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1377,6 +1384,13 @@
     "insurance provider pacific blue cross investigates cyberattack",
     "new google authenticator update locks ios 27 users out of accounts",
     "ai agents can cut security cornersand you wouldnt even notice",
-    "com group leader gets 145 years for blackmailing young girls"
+    "com group leader gets 145 years for blackmailing young girls",
+    "japans largest power company jera hacked operations unaffected",
+    "cisa orders federal agencies to patch hfs servers by thursday",
+    "google lets users opt out of ai training on search activity without disabling search history",
+    "why the service desk must rethink identity verification",
+    "microsoft rolls out entra id mfa checks to block automated fraud",
+    "cisa warns of hackers using ai tools to target federal agencies",
+    "xerox replacing uk printer qr labels after old domain serves porn"
   ]
 }
