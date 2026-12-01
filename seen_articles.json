@@ -677,7 +677,17 @@
     "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
     "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
     "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-    "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+    "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+    "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+    "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+    "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+    "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+    "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1357,6 +1367,16 @@
     "college board confirms data breach after unauthorized password changes",
     "qdir and desktopok windows utilities compromised to push python rat",
     "new balance japan suffers breach exposing 37 million customer records",
-    "webzio launches selfservice dark web apis with free monthly credits"
+    "webzio launches selfservice dark web apis with free monthly credits",
+    "defending against malicious use of agentic offensive frameworks",
+    "german drugstore dm discloses bazaarvoice customer data breach",
+    "hackers exploit critical wordpress wp rocket flaw to breach sites",
+    "aipowered react2keys campaign steals secrets from 400 organizations",
+    "easydns data breach exposes customer personal info aws keys",
+    "turnitin confirms student data exposed in education platform breach",
+    "insurance provider pacific blue cross investigates cyberattack",
+    "new google authenticator update locks ios 27 users out of accounts",
+    "ai agents can cut security cornersand you wouldnt even notice",
+    "com group leader gets 145 years for blackmailing young girls"
   ]
 }
