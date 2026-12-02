@@ -694,7 +694,17 @@
     "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
     "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-    "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
+    "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+    "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+    "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+    "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+    "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+    "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1391,6 +1401,16 @@
     "why the service desk must rethink identity verification",
     "microsoft rolls out entra id mfa checks to block automated fraud",
     "cisa warns of hackers using ai tools to target federal agencies",
-    "xerox replacing uk printer qr labels after old domain serves porn"
+    "xerox replacing uk printer qr labels after old domain serves porn",
+    "offis dcmtk dicom toolkit",
+    "wago os linux",
+    "nextgen healthcare mirth connect",
+    "hpe warns of hardcoded credentials in networking cop platform",
+    "docker sandboxes bug could leak ai api keys via malicious updates",
+    "uk probes suspected aipowered cyberattack on pensions department",
+    "fbi warns of scammers impersonating european venture capitalists",
+    "google upgrades android security and scam protection features",
+    "fake 2fa and ai apps on microsoft store hide backdoors",
+    "canada says aidriven attack breached its export permit system"
   ]
 }
