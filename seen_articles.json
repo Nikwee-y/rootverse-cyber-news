@@ -704,7 +704,16 @@
     "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
     "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
     "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-    "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+    "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+    "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+    "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+    "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1411,6 +1420,15 @@
     "fbi warns of scammers impersonating european venture capitalists",
     "google upgrades android security and scam protection features",
     "fake 2fa and ai apps on microsoft store hide backdoors",
-    "canada says aidriven attack breached its export permit system"
+    "canada says aidriven attack breached its export permit system",
+    "defense critical infrastructure community coordination guide",
+    "lawmakers probe data security at id verification firms",
+    "new tzrat android malware silently livestreams victims screens",
+    "pcloud confirms hackers accessed encrypted password vaults",
+    "whatsapp blocks logins on iphones running older ios versions",
+    "autonomous ai attack targeted perplexity to steal cloud credentials",
+    "ai pentest tool used to breach isps linux servers steal customer data",
+    "foxconn confirms security breach after hackers demand 15 million",
+    "ai agents are turning the open web into a checkpoint web"
   ]
 }
