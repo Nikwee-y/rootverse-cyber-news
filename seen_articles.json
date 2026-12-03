@@ -713,7 +713,15 @@
     "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
     "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
     "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-    "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/"
+    "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+    "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+    "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+    "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1429,6 +1437,14 @@
     "autonomous ai attack targeted perplexity to steal cloud credentials",
     "ai pentest tool used to breach isps linux servers steal customer data",
     "foxconn confirms security breach after hackers demand 15 million",
-    "ai agents are turning the open web into a checkpoint web"
+    "ai agents are turning the open web into a checkpoint web",
+    "how attackers are adapting clickfix into longer attack chains",
+    "uk announces ransomware payment ban for public sector orgs",
+    "port of rotterdam authority discloses data breach after cyberattack",
+    "osaic wealth data breach impacts personal info of 33 million people",
+    "devicecode phishing campaign plants rogue devices in 305 entra tenants",
+    "microsoft november windows updates break autodesk cloud sync",
+    "zeroclick attacks in microsoft 365 copilot enabled data theft",
+    "microsoft recent windows updates cause boot issues on some pcs"
   ]
 }
