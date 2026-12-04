@@ -721,7 +721,12 @@
     "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
     "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+    "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+    "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1445,6 +1450,11 @@
     "devicecode phishing campaign plants rogue devices in 305 entra tenants",
     "microsoft november windows updates break autodesk cloud sync",
     "zeroclick attacks in microsoft 365 copilot enabled data theft",
-    "microsoft recent windows updates cause boot issues on some pcs"
+    "microsoft recent windows updates cause boot issues on some pcs",
+    "critical vbulletin flaw lets attackers run commands without logging in",
+    "doordash discloses data breach caused by aipowered cyberattack",
+    "american bar association battles aipowered cyberattack",
+    "critical 21yearold linux flaw lets hackers bypass ipv6 firewall rules",
+    "fake meta ads manager apps in app store stole facebook accounts"
   ]
 }
