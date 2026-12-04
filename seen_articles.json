@@ -726,7 +726,16 @@
     "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
     "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
     "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-    "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
+    "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+    "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1455,6 +1464,15 @@
     "doordash discloses data breach caused by aipowered cyberattack",
     "american bar association battles aipowered cyberattack",
     "critical 21yearold linux flaw lets hackers bypass ipv6 firewall rules",
-    "fake meta ads manager apps in app store stole facebook accounts"
+    "fake meta ads manager apps in app store stole facebook accounts",
+    "critical jetbrains teamcity flaw exploited to hijack build agents",
+    "openemr healthcare software bugs exploited for credential theft",
+    "hackers now exploiting critical veeam flaws patched in august",
+    "hackers exploit new acronis backup vulnerability in the wild",
+    "woolworths discloses data breach affecting up to 14 million australians",
+    "vibe hacking ai lowers the bar for tinkerers and attackers",
+    "hackers use 820 youtube videos to spread robloxthemed malware",
+    "google chrome to block ecdsa p256 ca certs amid cryptography warnings",
+    "meta faces massive eu fine over facebook instagram scam ads"
   ]
 }
