@@ -735,7 +735,8 @@
     "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
     "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
     "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-    "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+    "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1473,6 +1474,7 @@
     "vibe hacking ai lowers the bar for tinkerers and attackers",
     "hackers use 820 youtube videos to spread robloxthemed malware",
     "google chrome to block ecdsa p256 ca certs amid cryptography warnings",
-    "meta faces massive eu fine over facebook instagram scam ads"
+    "meta faces massive eu fine over facebook instagram scam ads",
+    "gskill website hacked to distribute malware in software downloads"
   ]
 }
