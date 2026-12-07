@@ -744,7 +744,10 @@
     "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
     "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
     "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-    "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+    "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144",
+    "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1491,6 +1494,9 @@
     "liberty mutual investigates data breach after hackers email customers",
     "monash ivf data breach exposes fertility patient data",
     "principal financial group hit by cyberattack takes systems offline",
-    "fbi urges automated defenses against aipowered cyberattacks"
+    "fbi urges automated defenses against aipowered cyberattacks",
+    "microsoft warns of exchange server zeroday exploited in attacks",
+    "a vulnerability in microsoft azure api management could allow for privilege escalation",
+    "artexpot honeypot exploits artex ai flaws to hack back attackers"
   ]
 }
