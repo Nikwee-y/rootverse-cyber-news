@@ -757,7 +757,11 @@
     "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
     "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
     "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-    "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+    "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1517,6 +1521,10 @@
     "hackers flood github with fake windows apps to spread infostealers",
     "lg energy solution cyberattack disrupts global production",
     "aarp takes systems offline over airelated security concerns",
-    "hashicorp github breach exposes keys used to publish software"
+    "hashicorp github breach exposes keys used to publish software",
+    "australia post discloses data breach affecting 5 million customers",
+    "fortra revokes all cobalt strike license keys after cyberattack",
+    "woolworths shuts down website online shopping after new breach",
+    "doordash hack allegedly exposed 274 million email addresses"
   ]
 }
