@@ -747,7 +747,17 @@
     "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
     "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
     "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144",
-    "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+    "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-exchange-server-could-allow-for-arbitrary-code-execution_2026-145",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+    "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+    "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1497,6 +1507,16 @@
     "fbi urges automated defenses against aipowered cyberattacks",
     "microsoft warns of exchange server zeroday exploited in attacks",
     "a vulnerability in microsoft azure api management could allow for privilege escalation",
-    "artexpot honeypot exploits artex ai flaws to hack back attackers"
+    "artexpot honeypot exploits artex ai flaws to hack back attackers",
+    "a vulnerability in microsoft exchange server could allow for arbitrary code execution",
+    "hackers exploit nvidia driver flaws in nhn cloud hypervisor breach",
+    "teamviewer urges customers to patch max severity rce chain",
+    "grand theft access how gta vi became a lure in a cybercrime ecosystem",
+    "nrg energy discloses data breach exposing customer information",
+    "cisa warns of microsoft azure vulnerability exploited in attacks",
+    "hackers flood github with fake windows apps to spread infostealers",
+    "lg energy solution cyberattack disrupts global production",
+    "aarp takes systems offline over airelated security concerns",
+    "hashicorp github breach exposes keys used to publish software"
   ]
 }
