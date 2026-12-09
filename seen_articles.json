@@ -771,7 +771,17 @@
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
     "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-    "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+    "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+    "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+    "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1545,6 +1555,16 @@
     "siemens mendix runtime",
     "siemens industrial edge",
     "aiassisted hackers stole auth secrets in apereo cas attacks",
-    "texas workforce commission down for days amid account hijack reports"
+    "texas workforce commission down for days amid account hijack reports",
+    "ivanti warns of maxseverity itsm remote code execution flaw",
+    "nemesiis flaw exposes microsoft iis servers to zeroclick attacks",
+    "sap patches max severity flaws in commerce cloud api gateway",
+    "cefaly connected",
+    "emperador ransomware uses new systemkiller tool to disable security",
+    "microsoft patches 1300 flaws warns of exchange zeroday",
+    "extendthemes supply chain attack creates rogue wordpress admins",
+    "agco cyberattack disrupts manufacturing delays customer orders",
+    "microsoft fixes boot issues caused by recent windows updates",
+    "anthropic blocks aiassisted cryptanalysis amid fears of ecc weakness"
   ]
 }
