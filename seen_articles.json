@@ -787,7 +787,13 @@
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
     "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
     "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-    "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
+    "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+    "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+    "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1577,6 +1583,12 @@
     "microsoft resolves sql server issues caused by windows updates",
     "hashicorp confirms terraform cloud breach suspends services",
     "clickfix attacks install opencode ai agent to steal victims data",
-    "what social engineering attacks in 2026 taught us about identity security"
+    "what social engineering attacks in 2026 taught us about identity security",
+    "texas maryland confirm cyber incidents as unemployment sites go dark",
+    "critical nemesiis microsoft flaw now widely exploited in attacks",
+    "nestl confirms cyberattack impacting customer partner data",
+    "microsoft fixes printing issues triggered by security updates",
+    "microsoft confirms bluetooth issues after december windows updates",
+    "chatgpt web and codex are experiencing outages openai is rolling out a fix"
   ]
 }
