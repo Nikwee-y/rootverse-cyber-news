@@ -803,7 +803,17 @@
     "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-internet-information-services-iis-could-allow-for-remote-code-execution_2026-155",
     "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-citrix-netscaler-adc-gateway-and-svm-could-allow-for-remote-code-execution_2026-154",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+    "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+    "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1609,6 +1619,16 @@
     "a vulnerability in microsoft internet information services iis could allow for remote code execution",
     "multiple vulnerabilities in citrix netscaler adc gateway and svm could allow for remote code execution",
     "systerel s2opc",
-    "cirrus link solutions llc mqtt engine module for inductive automation ignition"
+    "cirrus link solutions llc mqtt engine module for inductive automation ignition",
+    "f5 warns of bigip apm ai security zerodays exploited in attacks",
+    "microsoft releases emergency patch for new iis zeroday exploited in attacks",
+    "exposed ransomware server reveals 238 compromised fortigate firewalls",
+    "new palo alto networks panos flaw actively targeted in attacks",
+    "sanctioned exchange cryptomus rebrands embraces botnet model",
+    "microsoft confirms windows hello issues after december updates",
+    "new turntag ics malware changed settings in attacks on water utilities",
+    "shinyhunters fbi breach exposed sensitive data of at least 100000 people",
+    "telecom is a production system closing the enterprise security blind spot",
+    "github says hackers breached 4300 internal repos in may incident"
   ]
 }
