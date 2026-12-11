@@ -793,7 +793,17 @@
     "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-    "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+    "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+    "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+    "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-internet-information-services-iis-could-allow-for-remote-code-execution_2026-155",
+    "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-citrix-netscaler-adc-gateway-and-svm-could-allow-for-remote-code-execution_2026-154",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1589,6 +1599,16 @@
     "nestl confirms cyberattack impacting customer partner data",
     "microsoft fixes printing issues triggered by security updates",
     "microsoft confirms bluetooth issues after december windows updates",
-    "chatgpt web and codex are experiencing outages openai is rolling out a fix"
+    "chatgpt web and codex are experiencing outages openai is rolling out a fix",
+    "sunhillo sureline",
+    "dynon skyview hdx efis",
+    "sungrow logger1000a",
+    "cyberpower systems powerpanel business edition ppbe",
+    "mindray te5 te7 te7 max ultrasound machines",
+    "critical vulnerability impacting aspnet and net framework requires immediate patching",
+    "a vulnerability in microsoft internet information services iis could allow for remote code execution",
+    "multiple vulnerabilities in citrix netscaler adc gateway and svm could allow for remote code execution",
+    "systerel s2opc",
+    "cirrus link solutions llc mqtt engine module for inductive automation ignition"
   ]
 }
