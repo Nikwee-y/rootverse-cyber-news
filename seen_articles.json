@@ -813,7 +813,14 @@
     "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
     "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
     "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "https://www.cisecurity.org/advisory/a-vulnerability-in-palo-alto-networks-pan-os-could-allow-for-denial-of-service_2026-156",
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1629,6 +1636,13 @@
     "new turntag ics malware changed settings in attacks on water utilities",
     "shinyhunters fbi breach exposed sensitive data of at least 100000 people",
     "telecom is a production system closing the enterprise security blind spot",
-    "github says hackers breached 4300 internal repos in may incident"
+    "github says hackers breached 4300 internal repos in may incident",
+    "a vulnerability in palo alto networks panos could allow for denial of service",
+    "ryanair data breach at payment provider impacts 500000 passengers",
+    "unpatched critical orjson python library flaws allow code execution",
+    "police seize chaos ransomware sites confirm link to blacksuit",
+    "czech government shuts down it systems to contain cyberattack",
+    "fl studio tells users please update to fix code execution flaw",
+    "logitech harmony cloud outage leaves tv remotes unusable for days"
   ]
 }
