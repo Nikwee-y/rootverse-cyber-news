@@ -820,7 +820,8 @@
     "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
     "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
     "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+    "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1643,6 +1644,7 @@
     "police seize chaos ransomware sites confirm link to blacksuit",
     "czech government shuts down it systems to contain cyberattack",
     "fl studio tells users please update to fix code execution flaw",
-    "logitech harmony cloud outage leaves tv remotes unusable for days"
+    "logitech harmony cloud outage leaves tv remotes unusable for days",
+    "mobile apps are on the front line of financial cybercrime"
   ]
 }
