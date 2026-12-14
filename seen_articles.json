@@ -823,7 +823,8 @@
     "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
     "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
     "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-    "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+    "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1649,6 +1650,7 @@
     "logitech harmony cloud outage leaves tv remotes unusable for days",
     "mobile apps are on the front line of financial cybercrime",
     "aipowered cyberattacks can be disrupted by tetris breakout",
-    "eve online data breach exposes players realworld identities"
+    "eve online data breach exposes players realworld identities",
+    "cloudflare to stop its 1111 dns service in belgium on january 2"
   ]
 }
