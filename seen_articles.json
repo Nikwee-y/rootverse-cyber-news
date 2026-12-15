@@ -838,7 +838,17 @@
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
     "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-    "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+    "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1679,6 +1689,16 @@
     "microsoft warns of freezes performance issues on pcs without tpm",
     "microsoft pushes emergency hotpatch for windows startup issues",
     "official windows mailbird installer compromised to push malware",
-    "hackers poison popup maker plugin feed to backdoor wordpress websites"
+    "hackers poison popup maker plugin feed to backdoor wordpress websites",
+    "siemens polarion",
+    "siemens comos",
+    "siemens wibu codemeter runtime",
+    "schneider electric powerlogic engineering suite",
+    "siemens sentron 7kt pac1261 data manager",
+    "siemens simatic s7 plcs web server",
+    "schneider electric modicon pacdrive ecostruxure microgrid battery energy storage system",
+    "schneider electric google brotli decoder",
+    "siemens scalance lpe9403 and lpe9423",
+    "siemens debsbom"
   ]
 }
