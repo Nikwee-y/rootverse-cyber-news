@@ -828,7 +828,17 @@
     "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
     "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+    "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+    "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+    "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+    "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+    "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1659,6 +1669,16 @@
     "microsoft 365 flaw let hackers spoof 100 brands in phishing emails",
     "deloitte discloses data breach affecting employee payroll info",
     "microsoft says december security updates may fail on some pcs",
-    "microsoft releases emergency fix for windows bluetooth issues"
+    "microsoft releases emergency fix for windows bluetooth issues",
+    "g7 cybersecurity working group statement on strengthening small and mediumsized enterprises cybersecurity capabilities",
+    "hackers automate nemesiis exploitation with selfspreading malware",
+    "barnes noble discloses data breach exposing customer info",
+    "critical python fastcore flaw unpatched 5 months after disclosure",
+    "akira ransomware disrupted in global takedown of 300 servers domains",
+    "backup is now a security control building the 2027 msp stack",
+    "microsoft warns of freezes performance issues on pcs without tpm",
+    "microsoft pushes emergency hotpatch for windows startup issues",
+    "official windows mailbird installer compromised to push malware",
+    "hackers poison popup maker plugin feed to backdoor wordpress websites"
   ]
 }
