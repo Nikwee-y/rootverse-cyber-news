@@ -848,7 +848,14 @@
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1699,6 +1706,13 @@
     "schneider electric modicon pacdrive ecostruxure microgrid battery energy storage system",
     "schneider electric google brotli decoder",
     "siemens scalance lpe9403 and lpe9423",
-    "siemens debsbom"
+    "siemens debsbom",
+    "ai attack tools are making margin calls on tech debt",
+    "hackers breach redsys payment gateway 500000 credit cards exposed",
+    "woolworths reports 180 million sales loss after cyberattacks",
+    "trend micro discloses data breach after nemesiis attacks",
+    "aipowered attack hijacked deutz serdia updates to push infostealer",
+    "phishing kit hijacks 2800 microsoft 365 accounts in automated attacks",
+    "cloud security credentials can be rotated but trust cant"
   ]
 }
