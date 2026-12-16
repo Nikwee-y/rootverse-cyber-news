@@ -855,7 +855,11 @@
     "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
     "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
     "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-    "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
+    "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+    "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1713,6 +1717,10 @@
     "trend micro discloses data breach after nemesiis attacks",
     "aipowered attack hijacked deutz serdia updates to push infostealer",
     "phishing kit hijacks 2800 microsoft 365 accounts in automated attacks",
-    "cloud security credentials can be rotated but trust cant"
+    "cloud security credentials can be rotated but trust cant",
+    "cisa ransomware gangs now exploiting vmware auth bypass flaw",
+    "insurance giant metlife discloses breach of groups benefits portals",
+    "microsoft fixes windows hello issues caused by december updates",
+    "allstate blames service disruptions on aidriven cyberattacks"
   ]
 }
