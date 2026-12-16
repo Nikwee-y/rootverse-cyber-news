@@ -859,7 +859,16 @@
     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
     "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-    "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+    "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1721,6 +1730,15 @@
     "cisa ransomware gangs now exploiting vmware auth bypass flaw",
     "insurance giant metlife discloses breach of groups benefits portals",
     "microsoft fixes windows hello issues caused by december updates",
-    "allstate blames service disruptions on aidriven cyberattacks"
+    "allstate blames service disruptions on aidriven cyberattacks",
+    "hackers exploit critical fortiweb flaw to create rogue admin accounts",
+    "cisco warns of max severity asa ftd firewall flaw exploited in attacks",
+    "24yearold oracle24shell database flaw lets remote hackers run commands",
+    "hostelworld data breach exposes guest bookings contact details",
+    "cisa warns of critical vmware vcenter server flaw exploited in attacks",
+    "the real challenge isnt the deadline its knowing your exposure",
+    "resy dining reservation service taken offline after security incident",
+    "randreaper uefi data wiper poses as windows chkdsk while erasing drives",
+    "webinar how browserbased attacks bypass traditional security defenses"
   ]
 }
