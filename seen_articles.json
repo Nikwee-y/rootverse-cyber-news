@@ -870,7 +870,17 @@
     "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
     "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
     "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+    "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+    "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1743,6 +1753,16 @@
     "randreaper uefi data wiper poses as windows chkdsk while erasing drives",
     "webinar how browserbased attacks bypass traditional security defenses",
     "us justice department confirms cyberattack amid ai hacking wave",
-    "luxury watchmaker omega discloses data breach impacting customers"
+    "luxury watchmaker omega discloses data breach impacting customers",
+    "inductive automation ignition",
+    "lantronix inc eds5000",
+    "dps telecom netguardian832g5",
+    "crebri technologies erp",
+    "tenda technology co hg15",
+    "tycon systems tpdinsc4820",
+    "offis dcmtk",
+    "netis systems mw5360",
+    "php fixes two critical rce flaws in apache modphp",
+    "tozed kangwei zlt x300 5g cpe router"
   ]
 }
