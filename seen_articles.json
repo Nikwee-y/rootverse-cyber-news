@@ -868,7 +868,9 @@
     "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
     "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
     "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-    "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
+    "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1739,6 +1741,8 @@
     "the real challenge isnt the deadline its knowing your exposure",
     "resy dining reservation service taken offline after security incident",
     "randreaper uefi data wiper poses as windows chkdsk while erasing drives",
-    "webinar how browserbased attacks bypass traditional security defenses"
+    "webinar how browserbased attacks bypass traditional security defenses",
+    "us justice department confirms cyberattack amid ai hacking wave",
+    "luxury watchmaker omega discloses data breach impacting customers"
   ]
 }
