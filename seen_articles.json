@@ -880,7 +880,16 @@
     "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
     "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+    "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1763,6 +1772,15 @@
     "offis dcmtk",
     "netis systems mw5360",
     "php fixes two critical rce flaws in apache modphp",
-    "tozed kangwei zlt x300 5g cpe router"
+    "tozed kangwei zlt x300 5g cpe router",
+    "bookingcom warns of thirdparty breach exposing id verification data",
+    "nemesiis exploitation from reconnaissance to ransomware",
+    "hackers now exploit maxseverity sap netweaver flaw in attacks",
+    "microsoft windows iis2bleed flaw now exploited in attacks",
+    "germany sends android device alerts to keenadu malware victims",
+    "microsoft users may need to reinstall windows to fix update failures",
+    "redis suffers security breach exposing customer database backups",
+    "ftc seeks 1 billion google settlement over childrens gemini privacy",
+    "tiktok fined 2 bilion in europe over addictive design"
   ]
 }
