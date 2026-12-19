@@ -899,7 +899,9 @@
     "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
     "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-    "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+    "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1801,6 +1803,8 @@
     "quest diagnostics breach exposes health data of 245 million patients",
     "polish energy giants hit by cyberattacks disrupting gas station sales",
     "sidechannel attack could leak 1password vault data to any site",
-    "freshbooks takes accounting platform offline after security threat"
+    "freshbooks takes accounting platform offline after security threat",
+    "fake fixes in openai codex claude code github issues push malware",
+    "konami breach impacts up to 224 million accounts dating back to 2003"
   ]
 }
