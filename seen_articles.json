@@ -901,7 +901,8 @@
     "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
     "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-    "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+    "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1805,6 +1806,7 @@
     "sidechannel attack could leak 1password vault data to any site",
     "freshbooks takes accounting platform offline after security threat",
     "fake fixes in openai codex claude code github issues push malware",
-    "konami breach impacts up to 224 million accounts dating back to 2003"
+    "konami breach impacts up to 224 million accounts dating back to 2003",
+    "hacker sentenced for russianbacked attacks on us energy sector"
   ]
 }
