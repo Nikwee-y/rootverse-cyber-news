@@ -902,7 +902,8 @@
     "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
     "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1807,6 +1808,7 @@
     "freshbooks takes accounting platform offline after security threat",
     "fake fixes in openai codex claude code github issues push malware",
     "konami breach impacts up to 224 million accounts dating back to 2003",
-    "hacker sentenced for russianbacked attacks on us energy sector"
+    "hacker sentenced for russianbacked attacks on us energy sector",
+    "critical keycloak flaw reportedly exploited to hijack accounts"
   ]
 }
