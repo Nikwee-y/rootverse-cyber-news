@@ -903,7 +903,14 @@
     "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
     "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
     "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+    "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1809,6 +1816,13 @@
     "fake fixes in openai codex claude code github issues push malware",
     "konami breach impacts up to 224 million accounts dating back to 2003",
     "hacker sentenced for russianbacked attacks on us energy sector",
-    "critical keycloak flaw reportedly exploited to hijack accounts"
+    "critical keycloak flaw reportedly exploited to hijack accounts",
+    "coinbase discloses vendor data breach exposing kyc verification info",
+    "nestl data breach exposed information of 1 million accounts",
+    "european railway operator eurostar discloses data breach",
+    "lastpass warns of new phishing attacks targeting master passwords",
+    "openai pauses eim1 model after ai agents go offtask plan wedding",
+    "aipowered artex attacks target us chipmakers federal agencies",
+    "why infostealerstolen passwords outlive the infection"
   ]
 }
