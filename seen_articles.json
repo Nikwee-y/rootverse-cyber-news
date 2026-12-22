@@ -912,7 +912,15 @@
     "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
     "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
     "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-    "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+    "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "https://www.cisecurity.org/advisory/a-vulnerability-in-samba-could-allow-for-information-disclosure_2026-163",
+    "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+    "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1827,6 +1835,14 @@
     "aipowered artex attacks target us chipmakers federal agencies",
     "why infostealerstolen passwords outlive the infection",
     "yazio data breach exposes personal data of 265 million users",
-    "alleged shinyhunters members indicted as murderforhire details emerge"
+    "alleged shinyhunters members indicted as murderforhire details emerge",
+    "a vulnerability in samba could allow for information disclosure",
+    "vercel removes 9100 malicious ai skills stealing windows credentials",
+    "apple patches mobilebackup zeroday flaw exploited in attacks",
+    "usps confirms cyberattack after the cabal claims data theft",
+    "ivanti shuts down itsm cloud services after aidriven cyberattack",
+    "german police investigate teen behind aibuilt prime market drug platform",
+    "archetyp dark web marketplace admin gets nine years in prison",
+    "us charges shinyhunters members with operating breachforums hacker forum"
   ]
 }
