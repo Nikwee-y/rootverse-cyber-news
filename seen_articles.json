@@ -910,7 +910,9 @@
     "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
     "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
     "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1823,6 +1825,8 @@
     "lastpass warns of new phishing attacks targeting master passwords",
     "openai pauses eim1 model after ai agents go offtask plan wedding",
     "aipowered artex attacks target us chipmakers federal agencies",
-    "why infostealerstolen passwords outlive the infection"
+    "why infostealerstolen passwords outlive the infection",
+    "yazio data breach exposes personal data of 265 million users",
+    "alleged shinyhunters members indicted as murderforhire details emerge"
   ]
 }
