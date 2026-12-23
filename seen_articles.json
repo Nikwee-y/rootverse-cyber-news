@@ -920,7 +920,10 @@
     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
     "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
     "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164",
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1843,6 +1846,9 @@
     "ivanti shuts down itsm cloud services after aidriven cyberattack",
     "german police investigate teen behind aibuilt prime market drug platform",
     "archetyp dark web marketplace admin gets nine years in prison",
-    "us charges shinyhunters members with operating breachforums hacker forum"
+    "us charges shinyhunters members with operating breachforums hacker forum",
+    "multiple vulnerabilities in servicenow ai platform could allow for arbitrary code execution",
+    "insurance giant sompo warns of breach exposing 276 million records",
+    "hackers breach microsoft cloud partner environments at dicker data"
   ]
 }
