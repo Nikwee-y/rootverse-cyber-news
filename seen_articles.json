@@ -932,7 +932,11 @@
     "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
     "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
     "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-    "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+    "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1867,6 +1871,10 @@
     "digicert barnes noble sites compromised to steal credit cards",
     "man pleads guilty to laundering crypto stolen in 190 million heist",
     "casio says yotpo breach exposed 135 million customer records",
-    "australian agencies pause online services over holidays to thwart hackers"
+    "australian agencies pause online services over holidays to thwart hackers",
+    "kfc japan warns of data breach affecting up to 1745 million customers",
+    "papercut ng mf servers targeted in aiassisted zeroday attacks",
+    "microsoft shares mitigations for unpatched windows smb flaw",
+    "mongodb warns of critical flaw enabling admin password resets"
   ]
 }
