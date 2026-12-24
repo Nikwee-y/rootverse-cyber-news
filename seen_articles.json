@@ -930,7 +930,9 @@
     "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
     "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
     "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-    "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+    "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1863,6 +1865,8 @@
     "servicenow warns of ai platform zeroday exploited in attacks",
     "financial services giant voya discloses data breach affecting advisors",
     "digicert barnes noble sites compromised to steal credit cards",
-    "man pleads guilty to laundering crypto stolen in 190 million heist"
+    "man pleads guilty to laundering crypto stolen in 190 million heist",
+    "casio says yotpo breach exposed 135 million customer records",
+    "australian agencies pause online services over holidays to thwart hackers"
   ]
 }
