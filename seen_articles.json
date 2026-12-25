@@ -936,7 +936,8 @@
     "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
     "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
     "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1875,6 +1876,7 @@
     "kfc japan warns of data breach affecting up to 1745 million customers",
     "papercut ng mf servers targeted in aiassisted zeroday attacks",
     "microsoft shares mitigations for unpatched windows smb flaw",
-    "mongodb warns of critical flaw enabling admin password resets"
+    "mongodb warns of critical flaw enabling admin password resets",
+    "singapore healthcare data breach impacts 11 million people"
   ]
 }
