@@ -937,7 +937,8 @@
     "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
     "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
     "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1877,6 +1878,7 @@
     "papercut ng mf servers targeted in aiassisted zeroday attacks",
     "microsoft shares mitigations for unpatched windows smb flaw",
     "mongodb warns of critical flaw enabling admin password resets",
-    "singapore healthcare data breach impacts 11 million people"
+    "singapore healthcare data breach impacts 11 million people",
+    "google finds yearold anacron backdoor affecting debian ubuntu kali linux"
   ]
 }
