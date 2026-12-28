@@ -943,7 +943,14 @@
     "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
     "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
     "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1889,6 +1896,13 @@
     "coinbase confirms christmas day exploit after 80 million in crypto withdrawals",
     "kali linux 20264 released with 5 new tools gnome 51",
     "vodafone data breach exposes banking details of some uk customers",
-    "rogers warns of data breach impacting internet and tv customers"
+    "rogers warns of data breach impacting internet and tv customers",
+    "halopsa urges selfhosted users to go offline amid zeroday attacks",
+    "academic publishing giant springer nature hit by cyberattack",
+    "japan suspends some online services after my number portal breach",
+    "blackboard confirms security breach behind global lms outage",
+    "mistral ai discloses breach asks users to rotate credentials",
+    "anthropic removes claude app system scanner after privacy backlash",
+    "microsoft to disable exchange online basic auth by default in january"
   ]
 }
