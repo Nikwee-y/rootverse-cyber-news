@@ -950,7 +950,16 @@
     "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
     "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
     "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1903,6 +1912,15 @@
     "blackboard confirms security breach behind global lms outage",
     "mistral ai discloses breach asks users to rotate credentials",
     "anthropic removes claude app system scanner after privacy backlash",
-    "microsoft to disable exchange online basic auth by default in january"
+    "microsoft to disable exchange online basic auth by default in january",
+    "papercut patches seven flaws exploited in zeroday attacks",
+    "hackers exploit critical rce flaw in bytedance ai agent",
+    "cisa confirms sonicwall auth bypass now exploited in attacks",
+    "wyoming declares state of emergency after flood of cyberattacks",
+    "google confirms hackers stole gemini 4 ai model code in breach",
+    "hidden claude code data collector used on less than 10 of users",
+    "red hat takes ansible galaxy offline following security breach",
+    "microsoft defender fails to block malicious sites on iphones",
+    "citrix discloses breach urges customers to rotate credentials"
   ]
 }
