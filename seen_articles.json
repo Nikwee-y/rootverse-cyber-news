@@ -960,7 +960,14 @@
     "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
     "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-    "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+    "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1923,6 +1930,13 @@
     "red hat takes ansible galaxy offline following security breach",
     "microsoft defender fails to block malicious sites on iphones",
     "citrix discloses breach urges customers to rotate credentials",
-    "happy 17th birthday to krebsonsecuritycom"
+    "happy 17th birthday to krebsonsecuritycom",
+    "26yearold linux glibc flaw gives hackers root on most distros",
+    "princess cruises phishing emails use real customer booking data",
+    "fake it support hackers moved 44 gb of data to the cloud in 80 minutes",
+    "new bunkerbuster linux kernel flaw lets attackers bypass firewalls",
+    "apache software foundation discloses breach resets credentials",
+    "webinar why protecting passwords is no longer enough",
+    "coinbase says christmas day hack didnt affect customer funds"
   ]
 }
