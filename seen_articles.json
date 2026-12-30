@@ -959,7 +959,8 @@
     "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
     "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1921,6 +1922,7 @@
     "hidden claude code data collector used on less than 10 of users",
     "red hat takes ansible galaxy offline following security breach",
     "microsoft defender fails to block malicious sites on iphones",
-    "citrix discloses breach urges customers to rotate credentials"
+    "citrix discloses breach urges customers to rotate credentials",
+    "happy 17th birthday to krebsonsecuritycom"
   ]
 }
