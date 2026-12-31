@@ -968,7 +968,11 @@
     "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
     "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
     "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1939,6 +1943,10 @@
     "apache software foundation discloses breach resets credentials",
     "webinar why protecting passwords is no longer enough",
     "coinbase says christmas day hack didnt affect customer funds",
-    "nsa confirms weaknesses in ecc dsa and diffiehellman cryptography"
+    "nsa confirms weaknesses in ecc dsa and diffiehellman cryptography",
+    "vail resorts data breach exposed personal info of 89 million guests",
+    "zoho confirms data breach after hackers compromise employee accounts",
+    "anthropic confirms failed cyberattacks amid google ai breach",
+    "new vim flaw allows linux macos command execution when opening files"
   ]
 }
