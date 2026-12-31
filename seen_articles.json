@@ -967,7 +967,8 @@
     "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
     "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
     "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-    "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1937,6 +1938,7 @@
     "new bunkerbuster linux kernel flaw lets attackers bypass firewalls",
     "apache software foundation discloses breach resets credentials",
     "webinar why protecting passwords is no longer enough",
-    "coinbase says christmas day hack didnt affect customer funds"
+    "coinbase says christmas day hack didnt affect customer funds",
+    "nsa confirms weaknesses in ecc dsa and diffiehellman cryptography"
   ]
 }
