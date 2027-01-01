@@ -972,7 +972,8 @@
     "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
     "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
     "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-    "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+    "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1947,6 +1948,7 @@
     "vail resorts data breach exposed personal info of 89 million guests",
     "zoho confirms data breach after hackers compromise employee accounts",
     "anthropic confirms failed cyberattacks amid google ai breach",
-    "new vim flaw allows linux macos command execution when opening files"
+    "new vim flaw allows linux macos command execution when opening files",
+    "virginia declares state of emergency over escalating ai cyberattacks"
   ]
 }
