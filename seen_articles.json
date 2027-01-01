@@ -973,7 +973,8 @@
     "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
     "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
     "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
   ],
   "titles": [
     "multiple vulnerabilities in ivanti products could allow for arbitrary code execution",
@@ -1949,6 +1950,7 @@
     "zoho confirms data breach after hackers compromise employee accounts",
     "anthropic confirms failed cyberattacks amid google ai breach",
     "new vim flaw allows linux macos command execution when opening files",
-    "virginia declares state of emergency over escalating ai cyberattacks"
+    "virginia declares state of emergency over escalating ai cyberattacks",
+    "new ios exploit kit d0wnp0ur targets iphones to steal session cookies"
   ]
 }
